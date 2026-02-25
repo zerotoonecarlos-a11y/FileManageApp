@@ -1,0 +1,14 @@
+/home/carlos/Documentos/curso/FileManageApp/bin/Debug/net10.0/FileManageApp
+/home/carlos/Documentos/curso/FileManageApp/bin/Debug/net10.0/FileManageApp.deps.json
+/home/carlos/Documentos/curso/FileManageApp/bin/Debug/net10.0/FileManageApp.runtimeconfig.json
+/home/carlos/Documentos/curso/FileManageApp/bin/Debug/net10.0/FileManageApp.dll
+/home/carlos/Documentos/curso/FileManageApp/bin/Debug/net10.0/FileManageApp.pdb
+/home/carlos/Documentos/curso/FileManageApp/obj/Debug/net10.0/FileManageApp.GeneratedMSBuildEditorConfig.editorconfig
+/home/carlos/Documentos/curso/FileManageApp/obj/Debug/net10.0/FileManageApp.AssemblyInfoInputs.cache
+/home/carlos/Documentos/curso/FileManageApp/obj/Debug/net10.0/FileManageApp.AssemblyInfo.cs
+/home/carlos/Documentos/curso/FileManageApp/obj/Debug/net10.0/FileManageApp.csproj.CoreCompileInputs.cache
+/home/carlos/Documentos/curso/FileManageApp/obj/Debug/net10.0/FileManageApp.dll
+/home/carlos/Documentos/curso/FileManageApp/obj/Debug/net10.0/refint/FileManageApp.dll
+/home/carlos/Documentos/curso/FileManageApp/obj/Debug/net10.0/FileManageApp.pdb
+/home/carlos/Documentos/curso/FileManageApp/obj/Debug/net10.0/FileManageApp.genruntimeconfig.cache
+/home/carlos/Documentos/curso/FileManageApp/obj/Debug/net10.0/ref/FileManageApp.dll
